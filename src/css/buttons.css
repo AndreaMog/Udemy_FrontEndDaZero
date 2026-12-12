@@ -3,9 +3,19 @@
     background-repeat: no-repeat;
     background-position: center;
     border: none;
-    transition: background-size 0.3s ease; /*Rallenta l'effetto applicato con l'hover*/
     margin: 0;
 }
-.button-icon:hover { /*Stile del tasto elimina applicato quando si passa col cursore sopra*/
+.button-animated {
+    transition: background-size 0.3s ease; /*Rallenta l'effetto applicato con l'hover*/
+}
+.button-animated:hover { /*Stile del tasto elimina applicato quando si passa col cursore sopra*/
     background-size: 30px;
+}
+.button-error {
+    color: red;
+    border-color: red;
+}
+.button-success {
+    color: green;
+    border-color: green;
 }
